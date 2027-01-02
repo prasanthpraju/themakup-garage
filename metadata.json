@@ -1,0 +1,6 @@
+{
+  "name": "MAKEUP GARAGE — Salon Billing & Management",
+  "description": "Luxury salon billing, invoicing, customer management, expense tracking, and business reports for MAKEUP GARAGE by Jezy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
